@@ -248,13 +248,9 @@
     color: rgba(245,242,236,0.75); margin-bottom: 1.2rem;
   }
 
-  .info-grid {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
-    margin-top: 2rem;
-  }
-  .info-item { padding: 1rem; border-left: 2px solid var(--gold); background: rgba(201,168,76,0.04); }
-  .info-label { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.3rem; }
-  .info-val { font-size: 0.9rem; color: var(--white); font-weight: 500; }
+
+
+
 
   .skills-wrap { }
   .skill-cat { margin-bottom: 2rem; }
@@ -326,7 +322,7 @@
   .edu-card:hover { border-color: var(--gold); box-shadow: 0 12px 36px rgba(0,0,0,0.3); }
 
   .edu-icon {
-    width: 44px; height: 44px; border-radius: 8px;
+    width: 44px; height: 44px; border-radius: px;
     background: rgba(201,168,76,0.12); display: flex; align-items: center; justify-content: center;
     font-size: 1.3rem; margin-bottom: 1rem;
   }
@@ -408,12 +404,14 @@
   }
   .contact-link:hover { border-color: var(--gold); transform: translateX(6px); }
 
-  .contact-link-icon {
+  .contact-link-icon { 
     width: 44px; height: 44px; border-radius: 8px;
     display: flex; align-items: center; justify-content: center;
     font-size: 1.3rem; flex-shrink: 0;
   }
-  .cl-wa .contact-link-icon { background: rgba(37,211,102,0.12); color: #25d366; }
+  .cl-wa .contact-link-icon { 
+ 
+    background: rgba(37,211,102,0.12); color: #25d366; }
   .cl-email .contact-link-icon { background: rgba(201,168,76,0.12); color: var(--gold); }
   .cl-phone .contact-link-icon { background: rgba(100,160,255,0.12); color: #64a0ff; }
 
